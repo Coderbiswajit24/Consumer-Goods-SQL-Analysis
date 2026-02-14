@@ -6,9 +6,15 @@ AtliQ Hardware, a leading computer hardware manufacturer, needed insights from t
 ## 🎯 Problem Statement
 The management team at AtliQ Hardware required quick answers to critical business questions but lacked the technical expertise to extract insights from their database. This project provides data-driven answers to support strategic decision-making.
 
+## 🏢 Project Domain
+
+**Industry:** Consumer Electronics & Hardware Manufacturing  
+**Business Area:** Sales Analytics & Market Intelligence  
+**Company Profile:** AtliQ Hardware - B2B hardware supplier across the world
+
 ## 🛠️ Tools & Technologies Used
 - **MySQL** - Database querying and analysis
-- **Git & Github** - For Version Control & 
+- **Git & Github** - For Version Control & Storing the Repository on Cloud
 - **PowerPoint** - Presentation of insights
 
 ## 📁 Project Structure
