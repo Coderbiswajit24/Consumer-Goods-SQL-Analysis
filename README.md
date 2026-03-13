@@ -1,10 +1,41 @@
 # 📊 Consumer Goods Ad-Hoc SQL Analysis Project
+## 📋 Table of Contents
+ 
+- [📌 Project Overview](#-project-overview)
+- [🎯 Problem Statement](#-problem-statement)
+- [📋 Project Task](#-project-task)
+- [🏢 Project Domain](#-project-domain)
+- [🛠️ Tools & Technologies Used](#️-tools--technologies-used)
+- [📁 Project Structure](#-project-structure)
+- [🔍 Business Questions Analyzed](#-business-questions-analyzed)
+- [💡 Key Insights](#-key-insights)
+- [🎯 Strategic Recommendations](#-strategic-recommendations)
+- [🚀 How to Use This Project](#-how-to-use-this-project)
+- [📚 Key Learnings](#-key-learnings)
+- [🎬 Video Presentation](#-video-presentation)
+- [📧 Contact](#-contact)
+ 
+---
 
 ## 📌 Project Overview
 AtliQ Hardware, a leading computer hardware manufacturer, needed insights from their sales data to make informed business decisions. This project analyzes 10 ad-hoc business questions using SQL queries to uncover key trends in products, customers, sales performance, and market presence.
 
 ## 🎯 Problem Statement
 The management team at AtliQ Hardware required quick answers to critical business questions but lacked the technical expertise to extract insights from their database. This project provides data-driven answers to support strategic decision-making.
+
+## 📋 Project Task
+ 
+> 🎭 **Role:** Imagine yourself as the applicant for this data analyst position and complete the following tasks:
+ 
+1. 📄 **Read the Requests** — Open `ad_hoc_sql_questions/ad-hoc-requests.pdf` which contains **10 ad-hoc business questions** that the management needs answers for.
+ 
+2. 🛢️ **Write SQL Queries** — Run SQL queries on the AtliQ Hardware database to answer each of the 10 business requests.
+ 
+3. 📊 **Build a Presentation** — Create a presentation to show your findings. Remember — the audience is **top-level management**, so keep it clear, visual, and to the point.
+ 
+4. 🎥 **Be Creative** — An **audio or video presentation** carries extra weightage. Make it engaging!
+ 
+---
 
 ## 🏢 Project Domain
 
@@ -58,7 +89,7 @@ The management team at AtliQ Hardware required quick answers to critical busines
 - **Segment Leaders:** Notebooks dominate with 129 products (33%), followed by Accessories (29%) and Peripherals (21%)
 - **Explosive Growth:** Desktop segment showed 214% growth (7 → 22 products)
 - **Revenue Distribution:** Retailers drive 73% of gross sales (1,219M USD) in FY 2021
-- **Seasonal Pattern:** Q3 experiences significant sales decline due to COVID-19 impact
+- **Gross Sales Declined:** AtliQ Hardwares experiences significant sales decline in Q3 of FY2020 due to COVID-19 impact For AtliQ Exclusive Customer .
 - **Bestsellers:** Pen drives lead Network & Storage division; mice dominate Peripherals & Accessories
 
 ## 🎯 Strategic Recommendations
@@ -74,12 +105,6 @@ Increase safety stock for bestsellers (pen drives, mice, laptops) by 25-30% and 
 
 **4. Develop Underperforming Segments**  
 Invest in Storage, Desktop, and Networking categories through market research to identify high-potential niches aligned with industry trends.
-
-## 📊 Sample Query Result
-
-**Question:** Which segment had the most increase in unique products in 2021 vs 2020?
-
-**Answer:** Accessories segment (+34 products, 49.27% increase)
 
 ## 🚀 How to Use This Project
 
@@ -102,10 +127,18 @@ Invest in Storage, Desktop, and Networking categories through market research to
 - Data-driven decision making and insight generation
 - Professional documentation and presentation skills
 
+## 🎬 Video Presentation
+ 
+> 📽️ Watch the full walkthrough of this project — SQL queries, insights, and recommendations explained visually.
+ 
+[![Video Presentation](https://img.shields.io/badge/Watch%20Presentation-FF0000?style=for-the-badge&logo=youtube&logoColor=white)]()
+  
+---
+
 ## 📧 Contact
 
-**LinkedIn:** https://www.linkedin.com/in/biswajitsasmal/  
-**Email:** biswajitsasmal.data@gmail.com 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/biswajitsasmal/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:biswajitsasmal.data@gmail.com)
 
 ---
 
