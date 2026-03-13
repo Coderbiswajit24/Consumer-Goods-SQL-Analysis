@@ -13,6 +13,7 @@
 - [🚀 How to Use This Project](#-how-to-use-this-project)
 - [📚 Key Learnings](#-key-learnings)
 - [🎬 Video Presentation](#-video-presentation)
+- [🏆 Credits & Acknowledgements](#-credits--acknowledgements)
 - [📧 Contact](#-contact)
  
 ---
@@ -134,7 +135,22 @@ Invest in Storage, Desktop, and Networking categories through market research to
 [![Video Presentation](https://img.shields.io/badge/Watch%20Presentation-FF0000?style=for-the-badge&logo=youtube&logoColor=white)]()
   
 ---
-
+## 🏆 Credits & Acknowledgements
+ 
+This project was built as part of the **Codebasics Resume Project Challenge #6**, designed to help aspiring data analysts build real-world portfolio projects.
+ 
+| 🙏 Credit | 💬 Details |
+|-----------|-----------|
+| **Challenge By** | [Codebasics](https://codebasics.io/) |
+| **Challenge Link** | [Resume Project Challenge #6](https://codebasics.io/challenges/codebasics-resume-project-challenge/7) |
+| **Dataset Source** | Provided by Codebasics for educational purposes |
+| **Mentors** | Dhaval Patel & Hemanand Vadivel — Codebasics |
+ 
+> 🎓 A huge thank you to the **Codebasics team** for creating this hands-on challenge that bridges the gap between learning SQL and applying it to real business scenarios!
+ 
+[![Codebasics](https://img.shields.io/badge/Codebasics-Challenge%20%236-blue?style=for-the-badge&logo=youtube&logoColor=white)](https://codebasics.io/challenges/codebasics-resume-project-challenge/7)
+ 
+---
 ## 📧 Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/biswajitsasmal/)
